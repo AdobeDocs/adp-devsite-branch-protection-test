@@ -1,48 +1,15 @@
-# OS and IDE generated files
+# OS
 .DS_Store
-.vscode
-.history
-.idea
-.editorconfig
 
-# npm / yarn
+# IDE
+.vscode
+
+# Environment variables
+.env
+
+# npm
 node_modules
 package-lock.json
-yarn-error.log
-.pnp.*
-.yarn/*
-
-# Keep in repo
-!.gitignore
-!.yarn.lock
-!.yarnrc.yml
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/sdks
-!.yarn/versions
-
-# Gatsby
-.env
-.cache
-public
-
-# Cypress
-cypress/videos
-cypress/screenshots
-
-# Lerna
-lerna-debug.log
-
-# Local GitHub Actions testing
-.actrc
-.secrets
-local-test.yml
-
-# Yalc
-.yalc
-yalc.lock
 
 # Lint output
-linter-output.txt
 linter-report.txt
